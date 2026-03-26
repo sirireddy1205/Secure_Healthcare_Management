@@ -1,0 +1,8 @@
+Patient Name: Ravi Kumar
+Age: 45
+Gender: Male
+Blood Pressure: 150/95
+Heart Rate: 92
+Diagnosis: Stage-1 Hypertension
+Doctor: Dr. Suresh
+Prescription: Amlodipine 5mg

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background:
+                linear-gradient(rgba(100, 100, 100, 0.5), rgba(84, 84, 84, 0.5)),
+                url("https://images.unsplash.com/photo-1584433144859-1fc3ab64a957");
+            background-size: cover;
+            background-position: center;
+            min-height: 110vh;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background: rgba(183, 28, 28, 0.95);
+        }
+
+        .dashboard-title {
+            color: #b71c1c;
+            font-weight: 700;
+        }
+
+        /* GLASS CARD */
+        .card {
+            border: none;
+            border-radius: 18px;
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+            transition: all 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .icon {
+            font-size: 38px;
+            color: #b71c1c;
+        }
+
+        .btn-danger {
+            border-radius: 25px;
+            padding: 10px 25px;
+            font-weight: 600;
+        }
+
+        /* SECTION CARD */
+        .status-card {
+            background: rgba(255,255,255,0.95);
+            border-radius: 18px;
+        }
+
+        .status-card li {
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- ADMIN NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark px-4 shadow">
+    <a class="navbar-brand fw-bold" href="/dashboard/">🛡️ Admin Panel</a>
+
+    <div class="ms-auto">
+        <a href="/dashboard/" class="btn btn-light me-2">Home</a>
+        <a href="/admin-panel/logs/" class="btn btn-outline-light me-2">Audit Logs</a>
+        <a href="/admin-panel/manage-users/" class="btn btn-outline-light me-2">Manage Users</a>
+        <a href="/logout/" class="btn btn-dark">Logout</a>
+    </div>
+</nav>
+
+<!-- DASHBOARD CONTENT -->
+<div class="container mt-5">
+
+    <div class="text-center mb-5">
+        <h2 class="text-white fw-bold">🔐 Admin Security Dashboard</h2>
+        <p class="text-light">
+            Centralized monitoring and control of the secure healthcare cloud
+        </p>
+    </div>
+
+    <div class="row g-4">
+        <!-- Audit Logs -->
+        <div class="col-md-4">
+            <div class="card p-4 text-center">
+                <div class="icon">📜</div>
+                <h5 class="mt-3 fw-bold">Audit Logs</h5>
+                <p class="text-muted">
+                    Monitor user access, uploads, downloads, and login history.
+                </p>
+                <a href="/admin-panel/logs/" class="btn btn-danger mt-2">
+                    View Logs
+                </a>
+            </div>
+        </div>
+
+        <!-- Manage Users -->
+        <div class="col-md-4">
+            <div class="card p-4 text-center">
+                <div class="icon">👥</div>
+                <h5 class="mt-3 fw-bold">Manage Users</h5>
+                <p class="text-muted">
+                    Control patient and doctor access privileges.
+                </p>
+                <a href="/admin-panel/manage-users/" class="btn btn-danger mt-2">
+                    Manage Users
+                </a>
+            </div>
+        </div>
+
+        <!-- Threat Alerts -->
+        <div class="col-md-4">
+            <div class="card p-4 text-center">
+                <div class="icon">⚠️</div>
+                <h5 class="mt-3 fw-bold">Threat Alerts</h5>
+                <p class="text-muted">
+                    View ML-based anomaly detection and security warnings.
+                </p>
+                <a href="/admin-panel/alerts/" class="btn btn-danger mt-2">
+                    View Alerts
+                </a>
+            </div>
+        </div>
+    </div>
+
+
+</div>
+
+</body>
+</html>
