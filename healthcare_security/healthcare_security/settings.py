@@ -134,7 +134,7 @@ EMAIL_HOST = 'smtp.gmail.com'
 EMAIL_PORT = 587
 EMAIL_USE_TLS = True
 
-EMAIL_HOST_USER = 'sanjaygeddati@gmail.com'
-EMAIL_HOST_PASSWORD = 'tokq nioy xved ccgh'
+EMAIL_HOST_USER = 'vs411650@gmail.com'
+EMAIL_HOST_PASSWORD = 'oqir wwcl rxag whqm'
 
 DEFAULT_FROM_EMAIL = EMAIL_HOST_USER
